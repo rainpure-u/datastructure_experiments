@@ -1,0 +1,10 @@
+build/
+out/
+*.exe
+!可执行文件/*.exe
+*.obj
+*.o
+*.a
+.vscode/
+.clangd
+compile_commands.json
